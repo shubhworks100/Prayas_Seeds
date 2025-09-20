@@ -1,0 +1,111 @@
+Overview:
+
+I am looking to build a professional, modern, and user-friendly website for Prayas Seeds, an agricultural startup focused on organic farming. The goal of the website is to raise brand awareness, provide information about our products, and engage both farmers and agricultural executives globally. This website should have a clean, informative design with smooth animations and interactive elements to enhance the user experience.
+
+Key Features:
+
+Responsive Design: The site should work seamlessly on desktop, tablet, and mobile devices.
+
+Design Style: Clean, modern, and minimalistic with earth-toned colors (greens, browns, and yellows) to reflect the organic and sustainable farming ethos.
+
+Animations: Smooth, subtle animations that bring attention to key sections like the homepage, product listings, and call-to-action buttons.
+
+Pages to Be Developed:
+
+Home Page:
+
+Header: Company logo, navigation menu, and contact info.
+
+Hero Section: Large banner image with a short intro about Prayas Seeds and a call-to-action button ("Learn More").
+
+Sections Below:
+
+Mission Statement with an image slider.
+
+Featured Products (3-4 highlighted items).
+
+Why Choose Us? (A brief explanation of the core values and benefits of our products).
+
+Footer: Contact info, social media links, newsletter subscription.
+
+About Us Page:
+
+Brief overview of Prayas Seeds and our commitment to organic farming.
+
+A section explaining our journey, values, and vision.
+
+Images showcasing our impact and community involvement.
+
+Product Page:
+
+List of all products with title, price, SKU, and brief details.
+
+Filter options (e.g., Organic, Best Sellers, New Arrivals).
+
+Each product should be a clickable link to its Detailed Product Page.
+
+Smooth hover effects on products with additional information shown when hovering.
+
+Detailed Product Page:
+
+Product Name, Price, SKU, and MOU (Minimum Order Units).
+
+Multiple high-quality images (Gallery or Carousel format).
+
+A detailed description of the product with basic text formatting (bold, underline, change text color, etc.).
+
+A section on How it Benefits Farmers and Usage Instructions.
+
+Call-to-action to download a product brochure (PDF download).
+
+Our Team Page:
+
+Display the team with professional pictures, names, and short bios.
+
+Option to hover over team members to learn more (could include social media links).
+
+Contact Us Page:
+
+Form to get in touch with us (name, email, message).
+
+Contact info (email, phone number, physical address).
+
+Map integration (if applicable).
+
+Social media links (Facebook, Instagram, LinkedIn).
+
+Live Chat Option:
+
+Implement a simple live chat option for users to ask questions in real-time. This can be powered by a third-party integration like Tawk.to or a custom-built chat system.
+
+Additional Requirements:
+
+SEO Optimization: Ensure that the site is optimized for search engines to attract more traffic.
+
+Security: Use HTTPS for secure browsing and ensure all forms (like the contact form) are spam-protected.
+
+Speed Optimization: The website should load quickly, especially since it may be accessed in rural areas with lower internet speeds.
+
+Content Management: Implement a simple CMS (like Netlify CMS, or headless CMS) so we can update content (like product details) easily.
+
+Analytics: Integrate Google Analytics to track website traffic and user behavior.
+
+Design Considerations:
+
+Brand Colors: Greens, browns, yellows, and earthy tones to align with the organic farming theme.
+
+Typography: Simple, easy-to-read fonts with modern headings and call-to-action buttons.
+
+Animations:
+
+Fade-in effects on page load.
+
+Hover animations for product images and buttons.
+
+Smooth transitions when moving between pages.
+
+Scroll animations to reveal content as the user scrolls.
+
+Final Notes:
+
+Website's Primary Goal: Build awareness about Prayas Seeds and attract users to learn more about the products we offer. There’s no checkout process or cart; the goal is to educate, engage, and convert visitors into leads (via contact form or live chat).
